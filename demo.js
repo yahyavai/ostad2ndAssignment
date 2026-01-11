@@ -14,7 +14,7 @@ studentForm.addEventListener('submit', function(e) {
     
     const name = nameInput.value.trim();
     const age = parseInt(ageInput.value);
-    const Class = gradeInput.value.trim();
+    const Class = classInput.value.trim();
     const grade = gradeInput.value.trim();
     
     if (name && age && Class && grade) {
@@ -67,4 +67,5 @@ function editStudent(index) {
 function deleteStudent(index) {
     students.splice(index, 1);
     renderStudents();
+
 }
